@@ -181,11 +181,21 @@ const createDocRoute = (type) => {
           invoice: "invoicePrefix",
           quotation: "quotationPrefix",
           proforma: "proformaPrefix",
+          purchase_order: "purchaseOrderPrefix",
+          purchase_bill: "purchaseBillPrefix",
+          delivery_challan: "deliveryChallanPrefix",
+          credit_note: "creditNotePrefix",
+          debit_note: "debitNotePrefix",
         };
         const nextNumMap = {
           invoice: "invoiceNextNumber",
           quotation: "quotationNextNumber",
           proforma: "proformaNextNumber",
+          purchase_order: "purchaseOrderNextNumber",
+          purchase_bill: "purchaseBillNextNumber",
+          delivery_challan: "deliveryChallanNextNumber",
+          credit_note: "creditNoteNextNumber",
+          debit_note: "debitNoteNextNumber",
         };
         const prefix = user[prefixMap[type]] || type.toUpperCase().slice(0, 3);
         const nextNum = user[nextNumMap[type]] || 1;
